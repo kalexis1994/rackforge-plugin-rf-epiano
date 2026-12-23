@@ -1,6 +1,26 @@
 {
   "schema_version": 2,
   "plugin_id": "org.rackforge.rf-epiano",
+  "actions": [
+    { "id": "trem-off", "label": "Trem Off", "parameter": "tremolo", "value": 0, "color": "cyan" },
+    { "id": "trem-light", "label": "Light Trem", "parameter": "tremolo", "value": 0.25, "color": "cyan" },
+    { "id": "trem-original", "label": "Original Trem", "parameter": "tremolo", "value": 0.5, "color": "cyan" },
+    { "id": "trem-cabinet", "label": "Cab Trem", "parameter": "tremolo", "value": 0.65, "color": "cyan" },
+    { "id": "speaker-direct", "label": "Direct", "parameter": "speaker", "value": 0, "color": "amber" },
+    { "id": "speaker-near", "label": "Cab Mix", "parameter": "speaker", "value": 0.33, "color": "amber" },
+    { "id": "speaker-far", "label": "Cab Mix", "parameter": "speaker", "value": 0.67, "color": "amber" },
+    { "id": "speaker-cabinet", "label": "Cabinet", "parameter": "speaker", "value": 1, "color": "amber" },
+    { "id": "trem-switch", "label": "Tremolo", "parameter": "tremolo", "value": 0.5, "off_value": 0, "color": "cyan" },
+    { "id": "speaker-switch", "label": "Speaker", "parameter": "speaker", "value": 1, "off_value": 0, "color": "amber" },
+    { "id": "level-soft", "label": "Soft", "parameter": "volume", "value": 0.5, "color": "green" },
+    { "id": "level-back", "label": "Backing", "parameter": "volume", "value": 0.7, "color": "green" },
+    { "id": "level-original", "label": "Original Vol", "parameter": "volume", "value": 0.8, "color": "green" },
+    { "id": "level-lead", "label": "Lead", "parameter": "volume", "value": 0.9, "color": "green" },
+    { "id": "trem-subtle", "label": "Subtle Trem", "parameter": "tremolo", "value": 0.1, "color": "cyan" },
+    { "id": "trem-medium", "label": "Mid Trem", "parameter": "tremolo", "value": 0.35, "color": "cyan" },
+    { "id": "trem-deep", "label": "Deep Trem", "parameter": "tremolo", "value": 0.8, "color": "cyan" },
+    { "id": "trem-full", "label": "Full Trem", "parameter": "tremolo", "value": 1, "color": "cyan" }
+  ],
   "home": {
     "layout": "dashboard",
     "components": [

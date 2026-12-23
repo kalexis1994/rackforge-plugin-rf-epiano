@@ -37,6 +37,13 @@ Press the encoder on the program name to browse the illustrated factory
 sounds, then confirm to load one. MENU opens the carousel with Programs,
 Presets, Volume, Tremolo, Speaker and Controls.
 
+The SMALL action guide offers direct settings for the three dials. Cyan
+indicates tremolo depth, amber indicates cabinet blend and green indicates
+output level. A bright selection matches the current value. Moving between
+stops leaves the row dim. The tremolo and speaker switches light up at any
+nonzero setting. Switching back on selects 50% tremolo or 100% cabinet.
+These edits keep the current program and reed voicing.
+
 A continuous sustain pedal sends MIDI CC 64 positions between 0 and 127. Partial pedal travel controls the felt pressure on released reeds, changing their decay and damping the upper partials more strongly. A held key keeps its own damper lifted. The highest five reeds ring naturally at every pedal position.
 
 RF-EPiano is based on the [OpenWurli DSP](https://github.com/hal0zer0/openwurli). The release also provides a source archive. [OpenWurli provenance](vendor/openwurli-dsp/UPSTREAM.md) · [RackForge SDK revision](https://github.com/kalexis1994/rackforge/tree/7a14c68aa208290587d985d606b0dbc17600ee07/crates/rackforge-plugin-sdk) · [Melange primitives revision](https://github.com/hal0zer0/melange/tree/7ecb36c7e237c66929a39f936734b8b5a63f128d)
