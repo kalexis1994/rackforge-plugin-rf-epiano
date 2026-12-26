@@ -22,25 +22,28 @@
     { "id": "trem-full", "label": "Full Trem", "parameter": "tremolo", "value": 1, "color": "cyan" }
   ],
   "home": {
-    "layout": "dashboard",
-    "components": [
+    "layout": "instrument",
+    "sections": [
       {
-        "type": "program"
+        "title": "200A",
+        "diagram": "reed_piano",
+        "controls": [
+          { "parameter": "volume", "label": "Volume" },
+          { "parameter": "tremolo", "label": "Tremolo" },
+          { "parameter": "speaker", "label": "Speaker" }
+        ]
       },
       {
-        "type": "knob",
-        "parameter": "volume",
-        "label": "Volume"
+        "title": "Tremolo",
+        "short_title": "Trem",
+        "diagram": "tremolo",
+        "controls": [{ "parameter": "tremolo", "label": "Depth" }]
       },
       {
-        "type": "knob",
-        "parameter": "tremolo",
-        "label": "Tremolo"
-      },
-      {
-        "type": "knob",
-        "parameter": "speaker",
-        "label": "Speaker"
+        "title": "Cabinet",
+        "short_title": "Cab",
+        "diagram": "crossfade",
+        "controls": [{ "parameter": "speaker", "label": "Blend" }]
       }
     ]
   },

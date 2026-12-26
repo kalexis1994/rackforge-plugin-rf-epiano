@@ -17,10 +17,17 @@ class SmallPanelTests(unittest.TestCase):
     def test_dials_and_shortcuts_follow_the_instrument_parameter_order(self):
         parameters = read("parameters.json")["parameters"]
         expected = [p["id"] for p in sorted(parameters, key=lambda p: p["order"])]
-        program, *dials = self.panel["home"]["components"]
-        self.assertEqual(program, {"type": "program"})
-        self.assertTrue(all(dial["type"] == "knob" for dial in dials))
-        self.assertEqual([dial["parameter"] for dial in dials], expected)
+        home = self.panel["home"]
+        self.assertEqual(home["layout"], "instrument")
+        piano, tremolo, cabinet = home["sections"]
+        self.assertEqual(piano["diagram"], "reed_piano")
+        self.assertEqual([dial["parameter"] for dial in piano["controls"]], expected)
+        for section, diagram, parameter in [(tremolo, "tremolo", "tremolo"),
+                                            (cabinet, "crossfade", "speaker")]:
+            self.assertEqual(section["diagram"], diagram)
+            self.assertEqual([c["parameter"] for c in section["controls"]], [parameter])
+        self.assertEqual(self.panel["pages"][0]["controls"][2]["frames"],
+                         ["@jack", "@blend", "@cabinet"])
         page, = self.panel["pages"]
         self.assertEqual({p["page"] for p in parameters}, {page["page"]})
         self.assertEqual([c["parameter"] for c in page["controls"]], expected)

@@ -20,6 +20,13 @@ Open **RF-EPiano** in PLAY. Use the arrows in **Program memory** to step through
 | **200A Cabinet Tremolo** | Cabinet sound with tremolo already engaged. |
 | **200A Bark** | A more assertive voicing for accents and rhythmic playing. |
 
+## Play from SMALL
+
+The 200A page shows all three dials. Turn the encoder to select Volume,
+Tremolo or Speaker, then press it to edit. Next opens a larger tremolo depth
+guide, followed by the direct-to-cabinet blend. Both detail pages edit the
+same settings as the front panel. The curve shows depth, not live audio.
+
 ## Work the front panel
 
 - **Volume** sets the piano's output.
